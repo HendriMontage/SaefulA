@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fee Rekber Saefularifincv</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }header {
+  background-color: #ffd700;
+  color: #000;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.content {
+  padding: 2rem;
+  text-align: center;
+}
+
+.minimal {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.services {
+  display: grid;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+.service-item {
+  background-color: #111;
+  border: 1px solid #ffd700;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  color: #ffd700;
+}
+
+.service-item img {
+  width: 30px;
+  height: 30px;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 2rem;
+}
+
+.icons img {
+  width: 40px;
+  height: 40px;
+}
+
+.whatsapp, .facebook {
+  margin-top: 2rem;
+}
+
+.whatsapp a, .facebook a {
+  display: inline-block;
+  margin: 0.5rem;
+  background-color: #25D366;
+  color: white;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.facebook a {
+  background-color: #3b5998;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FEE REKBER<br>Saefularifincv</h1>
+  </header>  <div class="content">
+    <div class="minimal">Minimal 1.000</div><div class="services">
+  <div class="service-item">
+    <img src="https://cryptologos.cc/logos/binance-coin-bnb-logo.png" alt="Binance">
+    <span>CV USDT BINANCE</span>
+  </div>
+  <div class="service-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/2933/2933884.png" alt="Saldo Non Premium">
+    <span>CV SALDO NON PREMIUM</span>
+  </div>
+  <div class="service-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/3596/3596142.png" alt="APK KYC">
+    <span>CV REFERRAL APK KYC</span>
+  </div>
+  <div class="service-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/3536/3536309.png" alt="Crypto">
+    <span>CV ALL COIN CRYPTO</span>
+  </div>
+</div>
+
+<div class="icons">
+  <img src="https://cryptologos.cc/logos/binance-coin-bnb-logo.png" alt="Binance">
+  <img src="https://cryptologos.cc/logos/bybit-logo.png" alt="Bybit">
+  <img src="https://cryptologos.cc/logos/okb-okb-logo.png" alt="OKX">
+  <img src="https://cryptologos.cc/logos/kucoin-kucoin-logo.png" alt="KuCoin">
+  <img src="https://cryptologos.cc/logos/bitget-logo.png" alt="Bitget">
+  <img src="https://cryptologos.cc/logos/indodax-logo.png" alt="Indodax">
+  <img src="https://cryptologos.cc/logos/mexc-logo.png" alt="MEXC">
+</div>
+
+<div class="whatsapp">
+  <a href="https://wa.me/qr/C3NBGJNDTKCZM1" target="_blank">Hubungi via WhatsApp</a>
+</div>
+<div class="facebook">
+  <a href="https://www.facebook.com/riki.pradana.73307" target="_blank">Kontak via Facebook</a>
+</div>
+
+  </div>
+</body>
+</html>
